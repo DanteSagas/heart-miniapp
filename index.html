@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Секретное сообщение</title>
+  <script src="https://telegram.org/js/telegram-web-app.js"></script>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <section id="love" class="screen">
+    <div id="stage" role="img" aria-label="Сердце из признаний в любви на разных языках">
+      <p class="fallback"><b>♥</b>Я тебя люблю<br>I love you<br>Te amo</p>
+    </div>
+    <button id="replay" type="button" hidden>Повторить</button>
+  </section>
+
+  <section id="start" class="screen">
+    <div class="term">
+      <p class="line sys">[system] Initializing heart.PROTOCOL_v2.0...</p>
+      <p class="line l2">[status] <span>READY</span></p>
+      <p class="line msg l3">&gt; Секретное сообщение для тебя, открой его</p>
+      <!-- посилання: без JavaScript відкриє запасний екран через :target -->
+      <a id="open" href="#love">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="11" width="16" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg>
+        СЕКРЕТНОЕ СООБЩЕНИЕ
+      </a>
+      <p class="hint">(или просто нажми в любом месте)</p>
+    </div>
+  </section>
+
+  <script src="phrases.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
